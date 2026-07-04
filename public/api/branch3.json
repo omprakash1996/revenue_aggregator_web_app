@@ -1,0 +1,77 @@
+[
+    {
+        "id": 1,
+        "product_name": "Mobile",
+        "revenue": "1000"
+    },
+    {
+        "id": 2,
+        "product_name": "Watch",
+        "revenue": "300"
+    },
+    {
+        "id": 3,
+        "product_name": "bag",
+        "revenue": "2000"
+    },
+    {
+        "id": 4,
+        "product_name": "books",
+        "revenue": "850"
+    },
+    {
+        "id": 5,
+        "product_name": "notebook",
+        "revenue": "1200"
+    },
+    {
+        "id": 6,
+        "product_name": "mobile cover",
+        "revenue": "5000"
+    },
+    {
+        "id": 7,
+        "product_name": "blanket",
+        "revenue": "340"
+    },
+    {
+        "id": 8,
+        "product_name": "cup",
+        "revenue": "273"
+    },
+    {
+        "id": 9,
+        "product_name": "water bottle",
+        "revenue": "4050"
+    },
+    {
+        "id": 10,
+        "product_name": "frying pan",
+        "revenue": "85"
+    },
+    {
+        "id": 11,
+        "product_name": "iron",
+        "revenue": "113"
+    },
+    {
+        "id": 12,
+        "product_name": "hair dryer",
+        "revenue": "32"
+    },
+    {
+        "id": 13,
+        "product_name": "Radio",
+        "revenue": "70"
+    },
+    {
+        "id": 14,
+        "product_name": "microwave",
+        "revenue": "145"
+    },
+    {
+        "id": 15,
+        "product_name": "speaker",
+        "revenue": "22"
+    }
+]

@@ -1,0 +1,77 @@
+[
+    {
+        "id": 1,
+        "product_name": "Mobile",
+        "revenue": "21"
+    },
+    {
+        "id": 2,
+        "product_name": "trousers",
+        "revenue": "11"
+    },
+    {
+        "id": 3,
+        "product_name": "shirt",
+        "revenue": "2000"
+    },
+    {
+        "id": 4,
+        "product_name": "pants",
+        "revenue": "850"
+    },
+    {
+        "id": 5,
+        "product_name": "AC",
+        "revenue": "1200"
+    },
+    {
+        "id": 6,
+        "product_name": "Laptop",
+        "revenue": "5000"
+    },
+    {
+        "id": 7,
+        "product_name": "innerwear",
+        "revenue": "9"
+    },
+    {
+        "id": 8,
+        "product_name": "coat",
+        "revenue": "273"
+    },
+    {
+        "id": 9,
+        "product_name": "Digital Camera",
+        "revenue": "4050"
+    },
+    {
+        "id": 10,
+        "product_name": "Headphones",
+        "revenue": "85"
+    },
+    {
+        "id": 11,
+        "product_name": "earbuds",
+        "revenue": "113"
+    },
+    {
+        "id": 12,
+        "product_name": "FM",
+        "revenue": "32"
+    },
+    {
+        "id": 13,
+        "product_name": "belt",
+        "revenue": "3"
+    },
+    {
+        "id": 14,
+        "product_name": "slipers",
+        "revenue": "6"
+    },
+    {
+        "id": 15,
+        "product_name": "shooes",
+        "revenue": "13"
+    }
+]
